@@ -165,8 +165,9 @@ shouldn't need to alter any of these. If you do want to specify them manually, m
 them **before** `find_package(Corrosion REQUIRED)`.
 
 - `Rust_TOOLCHAIN:STRING` - Specify a named rustup toolchain to use. Changes to this variable
-  resets all other options. Default: If the first-found `rustc` is a `rustup` proxy, then the default
-  rustup toolchain (see `rustup show`) is used. Otherwise, the variable is unset by default.
+  reset all other options. If the first-found `rustc` is a `rustup` proxy, Corrosion prefers the
+  active toolchain shown by `rustup show` and falls back to the first installed toolchain that
+  meets the version requirement. With a standalone `rustc`, the variable is unset by default.
 - `Rust_COMPILER:STRING` - Path to `rustc`, which should be used for compiling or for toolchain
   detection (if it is a `rustup` proxy). Default: The `rustc` in the first-found toolchain, either
   from `rustup`, or from a toolchain available in the user's `PATH`.
