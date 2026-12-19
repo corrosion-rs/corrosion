@@ -10,6 +10,8 @@ For rust executables and dynamic libraries corrosion provides a `corrosion_link_
 helper function to conveniently add the necessary flags to link C/C++ libraries into
 the rust target.
 
+Corrosion's CI covers interoperability between Rust and both C and C++ in CMake projects.
+
 ## Requirements
 
 - The latest release (v0.6) of Corrosion currently requires CMake 3.22 or newer.
